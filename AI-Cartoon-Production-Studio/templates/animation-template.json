@@ -1,0 +1,35 @@
+{
+  "scene_id": "SCENE_001",
+  "fps": 24,
+  "duration_seconds": 8,
+  "character_motion": [],
+  "facial_performance": [],
+  "lip_sync": {
+    "source": "approved_transcript",
+    "status": "pending"
+  },
+  "camera_motion": "",
+  "environment_motion": [],
+  "sound_design": [],
+  "provider": null,
+  "render_status": "blocked_until_provider_connected",
+  "rig": {
+    "type": "layered",
+    "mouth_set": [
+      "closed",
+      "A_I",
+      "E",
+      "O",
+      "U",
+      "M_B_P",
+      "F_V",
+      "L_TH"
+    ]
+  },
+  "parallax": {
+    "background": 0.3,
+    "midground": 1.0,
+    "foreground": 1.4
+  },
+  "style_version": "1.0"
+}

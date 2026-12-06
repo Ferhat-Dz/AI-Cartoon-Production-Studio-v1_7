@@ -1,0 +1,110 @@
+{
+  "style_version": "1.0",
+  "style": "flat_vector_2_5d",
+  "palette": {
+    "canvas": "#F6EFE6",
+    "calm_blue": "#7FA8D8",
+    "deep_indigo": "#4B4E8C",
+    "warm_coral": "#E8735F",
+    "soft_gold": "#F2B84B",
+    "ink": "#2B2438"
+  },
+  "skin_tones": [
+    {
+      "id": "tone_1",
+      "name": "porcelain",
+      "hex": "#F7DCC8"
+    },
+    {
+      "id": "tone_2",
+      "name": "peach",
+      "hex": "#F0BE98"
+    },
+    {
+      "id": "tone_3",
+      "name": "golden",
+      "hex": "#D9A06C"
+    },
+    {
+      "id": "tone_4",
+      "name": "caramel",
+      "hex": "#B97A4A"
+    },
+    {
+      "id": "tone_5",
+      "name": "umber",
+      "hex": "#8A5634"
+    },
+    {
+      "id": "tone_6",
+      "name": "deep",
+      "hex": "#5E3A24"
+    }
+  ],
+  "rendering": {
+    "outlines": false,
+    "shade_shapes_per_surface": 1,
+    "shade_darkening_percent": [
+      10,
+      15
+    ],
+    "skin_gradients": false,
+    "grain_percent": [
+      3,
+      5
+    ]
+  },
+  "proportions": {
+    "heads_tall": [
+      5,
+      6
+    ],
+    "fingers": 4
+  },
+  "mouth_set": [
+    "closed",
+    "A_I",
+    "E",
+    "O",
+    "U",
+    "M_B_P",
+    "F_V",
+    "L_TH"
+  ],
+  "parallax": {
+    "background": 0.3,
+    "midground": 1.0,
+    "foreground": 1.4
+  },
+  "pacing": {
+    "visual_change_seconds": [
+      5,
+      8
+    ],
+    "infographic_beat_seconds": [
+      20,
+      30
+    ],
+    "chapter_seconds": [
+      60,
+      90
+    ],
+    "max_on_screen_words": 7
+  },
+  "safe_areas": {
+    "16:9": {
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    "9:16": {
+      "canvas": [
+        1080,
+        1920
+      ],
+      "top_clear_percent": 10,
+      "bottom_clear_percent": 20
+    }
+  }
+}

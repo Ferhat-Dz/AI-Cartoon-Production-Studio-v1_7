@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "language": "en",
+  "episode_title": "",
+  "source": "transcript/transcript.json",
+  "source_transcript_version": 1,
+  "narration_is_verbatim": true,
+  "scenes": [
+    {
+      "scene_id": "SCENE_001",
+      "chapter_id": "CH_01",
+      "start_seconds": 0,
+      "end_seconds": 8,
+      "timing": "from_transcript",
+      "narration": "",
+      "segments": [
+        {
+          "id": "SEG_001",
+          "start": 0,
+          "end": 8,
+          "text": ""
+        }
+      ]
+    }
+  ]
+}

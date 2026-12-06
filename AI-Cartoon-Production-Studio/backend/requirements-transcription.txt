@@ -1,0 +1,4 @@
+# Local speech-to-text (default provider: faster-whisper). Needs ~1-3 GB disk for models.
+faster-whisper>=1.0.3
+# Optional cloud provider (set TRANSCRIPTION_PROVIDER=openai and OPENAI_API_KEY); files up to 25 MB.
+# openai>=1.40.0

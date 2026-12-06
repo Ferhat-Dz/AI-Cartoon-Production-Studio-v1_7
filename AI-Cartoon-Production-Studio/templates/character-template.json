@@ -1,0 +1,77 @@
+{
+  "character_id": "CHAR_001",
+  "name": "Character name",
+  "style": "flat_vector_2_5d",
+  "design": {
+    "silhouette": "",
+    "face_geometry": "",
+    "hair": "",
+    "palette": [],
+    "outfit": "",
+    "accessories": [],
+    "skin_tone": "",
+    "body_type": "",
+    "age_group": "",
+    "face_lock": {
+      "eye_spacing": "",
+      "brow_thickness": "",
+      "nose_mark": ""
+    }
+  },
+  "references": {
+    "front": null,
+    "side": null,
+    "three_quarter": null,
+    "back": null
+  },
+  "expressions": [
+    "neutral",
+    "happy",
+    "sad",
+    "surprised",
+    "angry",
+    "thinking",
+    "listening",
+    "speaking",
+    "awkward",
+    "relieved",
+    "anxious",
+    "confident"
+  ],
+  "poses": [
+    "standing",
+    "sitting",
+    "walking",
+    "pointing",
+    "gesturing",
+    "listening"
+  ],
+  "identity_lock": true,
+  "approval_status": "pending",
+  "style_version": "1.0",
+  "rig_parts": [
+    "head",
+    "hair",
+    "torso",
+    "upper_arm_l",
+    "lower_arm_l",
+    "hand_l",
+    "upper_arm_r",
+    "lower_arm_r",
+    "hand_r",
+    "legs",
+    "eyes",
+    "brows",
+    "mouth_set"
+  ],
+  "mouth_set": [
+    "closed",
+    "A_I",
+    "E",
+    "O",
+    "U",
+    "M_B_P",
+    "F_V",
+    "L_TH"
+  ]
+}

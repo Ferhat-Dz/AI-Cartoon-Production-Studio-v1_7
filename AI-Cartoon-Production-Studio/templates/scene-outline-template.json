@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "style_version": "1.0",
+  "language": "en",
+  "model": "",
+  "source_transcript_version": 1,
+  "episode": {
+    "title": "",
+    "central_idea": "",
+    "audience": "",
+    "tone": ""
+  },
+  "characters": [
+    {
+      "character_id": "CHAR_001",
+      "name": "",
+      "role": "",
+      "age_group": "",
+      "personality": "",
+      "visual_notes": "",
+      "approval_status": "pending"
+    }
+  ],
+  "chapters": [
+    {
+      "chapter_id": "CH_01",
+      "title": "",
+      "purpose": "",
+      "scene_ids": [
+        "SCENE_001"
+      ],
+      "start_seconds": 0,
+      "end_seconds": 8,
+      "approval_status": "pending"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "SCENE_001",
+      "chapter_id": "CH_01",
+      "start_seconds": 0,
+      "end_seconds": 8,
+      "timing": "from_transcript",
+      "pause_after_seconds": 0,
+      "transcript_segment_ids": [
+        "SEG_001"
+      ],
+      "characters": [
+        "CHAR_001"
+      ],
+      "beat_type": "character",
+      "purpose": "",
+      "action": "",
+      "emotion": "",
+      "visual_metaphor": "",
+      "transition": "",
+      "on_screen_text": [],
+      "environment": {
+        "location": ""
+      },
+      "notes": "",
+      "approval_status": "pending"
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,35 @@
+{
+  "scene_id": "SCENE_001",
+  "start_seconds": 0,
+  "end_seconds": 8,
+  "transcript_segment_ids": [],
+  "characters": [],
+  "dialogue": "",
+  "emotion": "",
+  "action": "",
+  "camera": {
+    "shot": "",
+    "angle": "",
+    "movement": "",
+    "parallax": {
+      "background": 0.3,
+      "midground": 1.0,
+      "foreground": 1.4
+    }
+  },
+  "environment": {
+    "location": "",
+    "background": "",
+    "motion": [],
+    "lighting": ""
+  },
+  "composition": {
+    "landscape": "",
+    "portrait": ""
+  },
+  "assets": [],
+  "approval_status": "pending",
+  "chapter_id": "CH_01",
+  "style_version": "1.0",
+  "beat_type": "character"
+}

@@ -1,0 +1,31 @@
+{
+  "report_id": "QA_001",
+  "episode_id": "",
+  "format": "16:9",
+  "status": "pending",
+  "issues": [
+    {
+      "severity": "critical|major|minor",
+      "timestamp": "00:00:00.000",
+      "asset_id": "",
+      "evidence": "",
+      "recommended_correction": ""
+    }
+  ],
+  "technical": {
+    "width": null,
+    "height": null,
+    "fps": null,
+    "video_codec": null,
+    "audio_codec": null,
+    "file_size_mb": null,
+    "playback_verified": false
+  },
+  "creative": {
+    "identity_continuity": null,
+    "style_version_match": null,
+    "subtitles_ok": null,
+    "safe_areas_ok": null
+  },
+  "final_approval": "user_pending"
+}

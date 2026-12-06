@@ -1,0 +1,47 @@
+{
+  "manifest_version": "1.0",
+  "project_id": "",
+  "style_version": "1.0",
+  "created_at": "",
+  "source_assets": [],
+  "generated_assets": [],
+  "approvals": [],
+  "tool_provenance": [],
+  "events": [],
+  "entry_shapes": {
+    "source_asset": {
+      "asset_id": "AUDIO_001",
+      "type": "audio",
+      "path": "",
+      "sha256": null,
+      "added_at": ""
+    },
+    "generated_asset": {
+      "asset_id": "IMG_001",
+      "type": "image|video|audio|json",
+      "path": "",
+      "version": 1,
+      "status": "draft|approved|rejected",
+      "created_by_skill": "",
+      "provider": "",
+      "prompt_version": "",
+      "style_version": "1.0",
+      "format": "16:9|9:16|both|null"
+    },
+    "approval": {
+      "gate": "script|characters|storyboard|animation|final",
+      "chapter_id": null,
+      "status": "approved|rejected",
+      "by": "user",
+      "at": "",
+      "notes": ""
+    },
+    "tool_provenance": {
+      "tool": "",
+      "version": "",
+      "invoked_by_skill": "",
+      "at": "",
+      "result": "success|failed|blocked"
+    }
+  }
+}
